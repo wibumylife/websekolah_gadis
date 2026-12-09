@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SMK Prama Artha - Aesthetic Pink</title>
+
+    <!-- Font & Ikon -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo-area">
+            <img src="assets/logo.jpg" alt="Logo SMK Swasta Prama Artha">
+            <span>Prama Artha</span>
+        </div>
+        <a href="#form" class="nav-btn">Daftar</a>
+    </nav>
+
+    <div class="container">
+        <!-- Hero -->
+        <section class="hero">
+            <span class="badge">Sekolah Unggul ✨</span>
+            <h1>Selamat Datang di <br><span>SMK Swasta Prama Artha</span></h1>
+            <p>Mencetak generasi kreatif, inovatif, dan siap kerja di Simalungun, Sumatera Utara.</p>
+
+            <!-- Foto Gedung Sekolah -->
+            <img src="assets/gedung.jpg" alt="Gedung SMK Swasta Prama Artha Bandar Huluan" class="foto-sekolah">
+        </section>
+
+        <!-- Tentang -->
+        <section>
+            <h2 class="section-title">Sekolah Yang Unggul</h2>
+            <div class="card">
+                <p><strong>SMK Swasta Prama Artha Bandar Huluan</strong> adalah institusi pendidikan vokasi yang berkomitmen menjadi Sekolah Unggul. Kami memadukan kurikulum nasional dengan kebutuhan industri masa kini.</p>
+                <p style="margin-top: 10px;">Dengan fasilitas memadai dan tenaga pendidik profesional, kami mempersiapkan siswa/i menjadi lulusan yang kompeten.</p>
+
+                <!-- Foto Halaman / Lapangan -->
+                <img src="assets/lapangan.jpg" alt="Halaman dan lapangan SMK Swasta Prama Artha" class="foto-lapangan">
+                <p class="caption">Halaman upacara SMK Swasta Prama Artha, Bandar Huluan.</p>
+            </div>
+        </section>
+
+        <!-- Visi Misi -->
+        <section>
+            <h2 class="section-title">Visi & Misi</h2>
+            <div class="card">
+                <div class="icon-box"><i class="fa-solid fa-eye"></i></div>
+                <h3>Visi Kami</h3>
+                <p>Terwujudnya lulusan yang unggul, berkarakter mulia, berwawasan global, dan berdaya saing tinggi di era digital.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box"><i class="fa-solid fa-bullseye"></i></div>
+                <h3>Misi Kami</h3>
+                <ul>
+                    <li>Menyelenggarakan pembelajaran berbasis teknologi industri.</li>
+                    <li>Membentuk karakter siswa yang berakhlak mulia.</li>
+                    <li>Meningkatkan kompetensi guru dan fasilitas belajar.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Jurusan -->
+        <section>
+            <h2 class="section-title">Program Keahlian</h2>
+            <div class="grid-jurusan">
+                <div class="jurusan-item"><i class="fa-solid fa-laptop-code jurusan-icon"></i><h4>RPL</h4><p>Rekayasa Perangkat Lunak</p></div>
+                <div class="jurusan-item"><i class="fa-solid fa-motorcycle jurusan-icon"></i><h4>TSM</h4><p>Teknik Sepeda Motor</p></div>
+                <div class="jurusan-item"><i class="fa-solid fa-briefcase jurusan-icon"></i><h4>MPLB</h4><p>Manajemen Perkantoran</p></div>
+                <div class="jurusan-item"><i class="fa-solid fa-calculator jurusan-icon"></i><h4>AKL</h4><p>Akuntansi & Keuangan</p></div>
+            </div>
+        </section>
+
+        <!-- Form -->
+        <section id="form" style="margin-top: 20px;">
+            <h2 class="section-title">Formulir Pendaftaran</h2>
+            <div class="card">
+                <form onsubmit="kirimData(event)">
+                    <div style="margin-bottom: 10px;">
+                        <label style="font-size: 0.85rem; font-weight: 700;">Nama Lengkap</label>
+                        <input type="text" id="nama" required placeholder="Masukkan nama">
+                    </div>
+                    <div style="margin-bottom: 15px;">
+                        <label style="font-size: 0.85rem; font-weight: 700;">Pilih Jurusan</label>
+                        <select id="jurusan" required>
+                            <option value="">-- Pilih Jurusan --</option>
+                            <option value="RPL">RPL</option>
+                            <option value="TSM">TSM</option>
+                            <option value="MPLB">MPLB</option>
+                            <option value="AKL">AKL</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">Kirim Pendaftaran 💖</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SMK Swasta Prama Artha.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
